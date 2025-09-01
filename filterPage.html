@@ -1,0 +1,137 @@
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="MobView.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/logo_lite-cbb357.png" type="image/png">
+    <title>Flipkart</title>
+</head>
+<body>
+     <div id="filterDiv" >
+        <div class="filterHeader">
+            <a href="MobView.html" class="backbt">
+                <svg width="19" height="16" viewBox="0 0 19 16" xmlns="http://www.w3.org/2000/svg"><path d="M17.556 7.847H1M7.45 1L1 7.877l6.45 6.817" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>
+            </a>
+            <div class="wordFil">
+               <h1> Filters   <span id="clear" style="display: none;">Clear Filters</span>
+</h1>
+            </div>
+
+        </div>
+        <div class="filterCatogories">
+            <div class="side">
+                <div class="list" id="price">
+                    <div class="price" onclick="showDetails('price')" >Price</div>
+                </div>
+                 <div class="list">
+                    <div class="price" onclick="showDetails('brand')">Brand</div>
+                </div>
+                <div class="list">
+                    <div class="price" onclick="showDetails('network')">Network Type</div>
+                </div>
+                <div class="list">
+                    <div class="price" onclick="showDetails('ratings')">
+                        Customer Ratings
+                    </div>
+                </div>
+                <div class="list">
+                    <div class="price">GST Invoice Available</div>
+                </div>
+                <div class="list">
+                    <div class="price">RAM</div>
+                </div>
+                <div class="list">
+                    <div class="price">Internal Storage</div>
+                </div>
+                <div class="list">
+                    <div class="price">Battery Capacity</div>
+                </div>
+                <div class="list">
+                    <div class="price">Screen Size</div>
+                </div>
+                <div class="list">
+                    <div class="price">Primary Camera</div>
+                </div>
+                <div class="list">
+                    <div class="price">Secondary Camera</div>
+                </div>
+                <div class="list">
+                    <div class="price">Processor Brand</div>
+                </div>
+                <div class="list">
+                    <div class="price">Speciality</div>
+                </div>
+                <div class="list">
+                    <div class="price">Resolution Type</div>
+                </div>
+                <div class="list">
+                    <div class="price">Operating System</div>
+                </div>
+                <div class="list">
+                    <div class="price">Network Type</div>
+                </div>
+                <div class="list">
+                    <div class="price">Sim Type</div>
+                </div>
+                <div class="list">
+                    <div class="price">Offers</div>
+                </div>
+                <div class="list">
+                    <div class="price">Features</div>
+                </div>
+                <div class="list">
+                    <div class="price">Type</div>
+                </div>
+                <div class="list">
+                    <div class="price">Number of Cores</div>
+                </div>
+                <div class="list">
+                    <div class="price">Availability</div>
+                </div>
+                <div class="list">
+                    <div class="price">Discount</div>
+                </div>
+                <div class="list">
+                    <div class="price">Operating System</div>
+                </div>
+                <div class="list">
+                    <div class="price">Clock Speed</div>
+                </div>
+                <div class="list">
+                    <div class="price">Category</div>
+                </div>
+            </div>
+            <div class="filterDetails">
+                <div class="filterDetails-sub1" id="filtercont">
+                    <!-- <div class="itemslist">
+                        <div class="itemlist-one">
+                            <img class="before" src="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png?q=90" alt="" class="" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png 1x, https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png 2x, " fetchpriority="auto" height="18" width="18" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain;">
+                            <img class="after" src="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png?q=90" alt="" class="" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png 1x, https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png 2x, " fetchpriority="auto" height="18" width="18" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain;">
+                        </div>
+                        
+                        <div class="itemlist-one">
+                            <img class="before" src="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png?q=90" alt="" class="" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png 1x, https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/unchecked-58d79d4f.png 2x, " fetchpriority="auto" height="18" width="18" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain;">
+                            <img class="after" src="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png?q=90" alt="" class="" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png 1x, https://static-assets-web.flixcart.com/www/linchpin/batman-returns/cross-platform-images/images/checked-b672f083.png 2x, " fetchpriority="auto" height="18" width="18" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit:
+                                 
+                        </div>
+                    </div> -->            
+
+                </div>
+
+            </div>
+        </div>
+        <div class="filterFooter">
+            <div class="numOfProduct">
+                <div class="Num">11,134</div>
+                <div class="productsFound">products found</div>
+            </div>
+            <div id="apply" onclick="applyfilter()"><div>Apply</div></div>
+            
+        </div>
+
+
+    </div>
+    <script src="filterpage.js"></script>
+    
+</body>
+</html>
